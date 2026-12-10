@@ -1,18 +1,7 @@
 # Hi there🌸, I am Chaimae Boultam  
 
-**💻 Software Engineer | 💡 Tech Enthusiast | 🚀 Always Learning**  
+A dedicated Software Engineer with recent experience at Oracle, contributing to projects utilizing Rust, C and C++. Graduated with a State Engineering Diploma in Software Engineering from the National School of Applied Sciences of Al Hoceima (ENSAH).
+Leveraging a strong foundation in software development and cloud infrastructure, combined with hands-on internship experience and academic rigor to build and support innovative technology solutions.
+Fluent in French and English, with strong collaboration skills in diverse, multicultural environments.
 
-👩‍💻 **Currently exploring**: Spring Boot, MERN Stack 
-
-✨ **Ask me about**: Java, Spring, Python, JavaScript, MongoDB, Linux, PHP, Machine Learning  
-
-🌷 **Passionate about**:  
-- Building smart and efficient solutions 💡  
-- Exploring AI & Machine Learning 🤖  
-- Continuous learning & self-growth 📚  
-
-📫 **Let's connect!**  
-💌 Email: [chaimaeboultam2002@gmail.com](mailto:chaimaeboultam2002@gmail.com)  
-💖 **Fun fact**: Hot Chocolate, code, and creativity fuel my days! ☕💻✨  
-
-=>My portfolio: https://portfoliochaimaeboultam-puce.vercel.app
+Portfolio:  https://portfoliochaimaeboultam-puce.vercel.app
